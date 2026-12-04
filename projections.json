@@ -892,14 +892,6 @@
     "fum": 1
   },
   {
-    "name": "Harrison Butker",
-    "pos": "K",
-    "team": "KC",
-    "depth": "K1",
-    "fgYds": 692,
-    "pat": 40
-  },
-  {
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "team": "SEA",
@@ -2228,6 +2220,21 @@
     "fum": 1
   },
   {
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "team": "NO",
+    "depth": "QB3",
+    "passYds": 3666,
+    "passTd": 22,
+    "int": 12,
+    "rushYds": 343,
+    "rushTd": 3,
+    "rec": 0,
+    "recYds": 0,
+    "recTd": 0,
+    "fum": 3
+  },
+  {
     "name": "Tyrod Taylor",
     "pos": "QB",
     "team": "GB",
@@ -2719,7 +2726,7 @@
     "name": "Jordan Mason",
     "pos": "RB",
     "team": "MIN",
-    "depth": "RB1",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3311,7 +3318,7 @@
     "name": "Tutu Atwell",
     "pos": "WR",
     "team": "LAR",
-    "depth": "WR3",
+    "depth": "WR4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3319,8 +3326,8 @@
     "rushTd": 0,
     "rec": 4,
     "recYds": 62,
-    "recTd": 3,
-    "fum": 1
+    "recTd": 2,
+    "fum": 0
   },
   {
     "name": "Tommy Stevens",
@@ -4949,21 +4956,6 @@
     "fum": 1
   },
   {
-    "name": "Joshua Pitsenberger",
-    "pos": "RB",
-    "team": "HOU",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Bijan Robinson",
     "pos": "RB",
     "team": "ATL",
@@ -5075,6 +5067,21 @@
     "depth": "K1",
     "fgYds": 792,
     "pat": 36
+  },
+  {
+    "name": "Jaydon Blue",
+    "pos": "RB",
+    "team": "PHI",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 289,
+    "rushTd": 2,
+    "rec": 9,
+    "recYds": 67,
+    "recTd": 2,
+    "fum": 1
   },
   {
     "name": "Cody White",
@@ -6221,7 +6228,7 @@
     "name": "Jordyn Tyson",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR2",
+    "depth": "WR3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7017,7 +7024,7 @@
     "name": "Aaron Jones Sr.",
     "pos": "RB",
     "team": "MIN",
-    "depth": "RB2",
+    "depth": "RB1",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7645,12 +7652,12 @@
     "name": "Quinn Ewers",
     "pos": "QB",
     "team": "JAX",
-    "depth": "QB2",
+    "depth": "QB3",
     "passYds": 195,
     "passTd": 1,
     "int": 1,
     "rushYds": 16,
-    "rushTd": 1,
+    "rushTd": 2,
     "rec": 0,
     "recYds": 0,
     "recTd": 0,
@@ -8462,7 +8469,7 @@
     "name": "Xavier Smith",
     "pos": "WR",
     "team": "LAR",
-    "depth": "WR4",
+    "depth": "WR3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -8471,7 +8478,7 @@
     "rec": 7,
     "recYds": 95,
     "recTd": 1,
-    "fum": 0
+    "fum": 1
   },
   {
     "name": "Van Jefferson",
@@ -8657,7 +8664,7 @@
     "name": "Devaughn Vele",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR3",
+    "depth": "WR2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9033,7 +9040,7 @@
     "name": "Jalen Reagor",
     "pos": "WR",
     "team": "MIA",
-    "depth": "WR1",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9454,21 +9461,6 @@
     "rushTd": 8,
     "rec": 2,
     "recYds": 10,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
-    "name": "Jawhar Jordan",
-    "pos": "RB",
-    "team": "HOU",
-    "depth": "RB4",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 127,
-    "rushTd": 1,
-    "rec": 5,
-    "recYds": 33,
     "recTd": 2,
     "fum": 1
   },
@@ -10374,21 +10366,6 @@
     "fum": 1
   },
   {
-    "name": "J.K. Dobbins",
-    "pos": "RB",
-    "team": "DEN",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 732,
-    "rushTd": 6,
-    "rec": 26,
-    "recYds": 190,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
     "name": "Jonathan Taylor",
     "pos": "RB",
     "team": "IND",
@@ -10419,7 +10396,7 @@
     "fum": 3
   },
   {
-    "name": "AJ Dillon",
+    "name": "A.J. Dillon",
     "pos": "RB",
     "team": "PHI",
     "depth": "RB1",
