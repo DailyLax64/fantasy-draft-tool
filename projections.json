@@ -173,21 +173,6 @@
     "fum": 0
   },
   {
-    "name": "Behren Morton",
-    "pos": "QB",
-    "team": "NE",
-    "depth": "QB3",
-    "passYds": 3400,
-    "passTd": 20,
-    "int": 11,
-    "rushYds": 200,
-    "rushTd": 2,
-    "rec": 0,
-    "recYds": 0,
-    "recTd": 0,
-    "fum": 2
-  },
-  {
     "name": "Oronde Gadsden",
     "pos": "TE",
     "team": "LAC",
@@ -562,6 +547,21 @@
     "fum": 1
   },
   {
+    "name": "Robert Henry Jr.",
+    "pos": "RB",
+    "team": "WAS",
+    "depth": "RB4",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Efton Chism III",
     "pos": "WR",
     "team": "NE",
@@ -685,7 +685,7 @@
     "name": "Quez Watkins",
     "pos": "WR",
     "team": "IND",
-    "depth": "WR6",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -949,6 +949,21 @@
     "rec": 60,
     "recYds": 650,
     "recTd": 5,
+    "fum": 1
+  },
+  {
+    "name": "Justin Joly",
+    "pos": "TE",
+    "team": "MIA",
+    "depth": "TE3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 23,
+    "recYds": 230,
+    "recTd": 2,
     "fum": 1
   },
   {
@@ -1373,21 +1388,6 @@
     "fum": 1
   },
   {
-    "name": "Nick Westbrook-Ikhine",
-    "pos": "WR",
-    "team": "IND",
-    "depth": "WR5",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 10,
-    "recYds": 135,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
     "name": "Kalif Raymond",
     "pos": "WR",
     "team": "CHI",
@@ -1459,7 +1459,7 @@
     "name": "Chris Godwin Jr.",
     "pos": "WR",
     "team": "TB",
-    "depth": "WR2",
+    "depth": "WR3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -2051,7 +2051,7 @@
     "name": "Jalen Nailor",
     "pos": "WR",
     "team": "LV",
-    "depth": "WR3",
+    "depth": "WR2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -2307,16 +2307,16 @@
     "name": "Dohnte Meyers",
     "pos": "WR",
     "team": "CIN",
-    "depth": "WR4",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 0,
+    "rushYds": 20,
     "rushTd": 0,
     "rec": 17,
     "recYds": 190,
-    "recTd": 2,
-    "fum": 0
+    "recTd": 6,
+    "fum": 1
   },
   {
     "name": "Kenyon Sadiq",
@@ -2922,7 +2922,7 @@
     "name": "Zaire Mitchell-Paden",
     "pos": "TE",
     "team": "CLE",
-    "depth": "TE1",
+    "depth": "TE3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -4623,7 +4623,7 @@
     "name": "Eric Saubert",
     "pos": "TE",
     "team": "SEA",
-    "depth": "TE2",
+    "depth": "TE3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -4631,7 +4631,7 @@
     "rushTd": 0,
     "rec": 3,
     "recYds": 27,
-    "recTd": 3,
+    "recTd": 5,
     "fum": 1
   },
   {
@@ -4762,21 +4762,6 @@
     "fum": 1
   },
   {
-    "name": "Michael Penix Jr.",
-    "pos": "QB",
-    "team": "ATL",
-    "depth": "QB3",
-    "passYds": 2194,
-    "passTd": 13,
-    "int": 8,
-    "rushYds": 94,
-    "rushTd": 1,
-    "rec": 0,
-    "recYds": 0,
-    "recTd": 0,
-    "fum": 3
-  },
-  {
     "name": "Carnell Tate",
     "pos": "WR",
     "team": "TEN",
@@ -4892,15 +4877,15 @@
     "name": "Nick Kallerup",
     "pos": "TE",
     "team": "SEA",
-    "depth": "TE3",
+    "depth": "TE2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
     "rushYds": 0,
     "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
+    "rec": 35,
+    "recYds": 380,
+    "recTd": 3,
     "fum": 1
   },
   {
@@ -5395,7 +5380,7 @@
     "name": "Jack Bech",
     "pos": "WR",
     "team": "LV",
-    "depth": "WR2",
+    "depth": "WR3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -6143,6 +6128,21 @@
     "fum": 0
   },
   {
+    "name": "Anthony Tyus III",
+    "pos": "RB",
+    "team": "CAR",
+    "depth": "RB4",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Dameon Pierce",
     "pos": "RB",
     "team": "CHI",
@@ -6230,6 +6230,21 @@
     "rec": 14,
     "recYds": 103,
     "recTd": 1,
+    "fum": 1
+  },
+  {
+    "name": "Malick Meiga",
+    "pos": "WR",
+    "team": "MIA",
+    "depth": "WR1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 20,
+    "rushTd": 0,
+    "rec": 80,
+    "recYds": 1000,
+    "recTd": 6,
     "fum": 1
   },
   {
@@ -6504,21 +6519,6 @@
     "fum": 1
   },
   {
-    "name": "Stone Smartt",
-    "pos": "TE",
-    "team": "NO",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 3,
-    "recYds": 27,
-    "recTd": 5,
-    "fum": 1
-  },
-  {
     "name": "Vinny Anthony II",
     "pos": "WR",
     "team": "ATL",
@@ -6597,7 +6597,7 @@
     "name": "Tanner Conner",
     "pos": "TE",
     "team": "NE",
-    "depth": "TE1",
+    "depth": "TE3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -6660,21 +6660,6 @@
     "recYds": 897,
     "recTd": 7,
     "fum": 0
-  },
-  {
-    "name": "David Montgomery",
-    "pos": "RB",
-    "team": "HOU",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 986,
-    "rushTd": 8,
-    "rec": 32,
-    "recYds": 235,
-    "recTd": 1,
-    "fum": 1
   },
   {
     "name": "Scotty Miller",
@@ -7126,6 +7111,21 @@
     "pts": 92.0
   },
   {
+    "name": "Joe Mixon",
+    "pos": "RB",
+    "team": "SEA",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Zavion Thomas",
     "pos": "WR",
     "team": "CHI",
@@ -7507,6 +7507,21 @@
     "fum": 2
   },
   {
+    "name": "Carson Steele",
+    "pos": "RB",
+    "team": "PHI",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Keon Coleman",
     "pos": "WR",
     "team": "BUF",
@@ -7519,21 +7534,6 @@
     "rec": 29,
     "recYds": 375,
     "recTd": 3,
-    "fum": 1
-  },
-  {
-    "name": "Justin Shorter",
-    "pos": "WR",
-    "team": "PHI",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
     "fum": 1
   },
   {
@@ -7675,16 +7675,16 @@
     "name": "Colbie Young",
     "pos": "WR",
     "team": "CIN",
-    "depth": "WR5",
+    "depth": "WR4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 20,
+    "rushYds": 0,
     "rushTd": 0,
     "rec": 11,
     "recYds": 140,
     "recTd": 1,
-    "fum": 1
+    "fum": 0
   },
   {
     "name": "Glen Coffee",
@@ -8372,7 +8372,7 @@
     "name": "Denzel Boston",
     "pos": "WR",
     "team": "CLE",
-    "depth": "WR1",
+    "depth": "WR2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -8594,6 +8594,21 @@
     "fum": 1
   },
   {
+    "name": "Kyrese Rowan",
+    "pos": "WR",
+    "team": "NO",
+    "depth": "WR1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 20,
+    "rushTd": 0,
+    "rec": 80,
+    "recYds": 1000,
+    "recTd": 6,
+    "fum": 1
+  },
+  {
     "name": "Harrison Bryant",
     "pos": "TE",
     "team": "IND",
@@ -8696,6 +8711,21 @@
     "rec": 4,
     "recYds": 28,
     "recTd": 2,
+    "fum": 1
+  },
+  {
+    "name": "Ihmir Smith-Marsette",
+    "pos": "WR",
+    "team": "BAL",
+    "depth": "WR1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 20,
+    "rushTd": 0,
+    "rec": 80,
+    "recYds": 1000,
+    "recTd": 6,
     "fum": 1
   },
   {
@@ -9368,12 +9398,42 @@
     "fum": 1
   },
   {
+    "name": "Jawhar Jordan",
+    "pos": "RB",
+    "team": "HOU",
+    "depth": "RB4",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 127,
+    "rushTd": 1,
+    "rec": 5,
+    "recYds": 33,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Daniel Carlson",
     "pos": "K",
     "team": "MIA",
     "depth": "K1",
     "fgYds": 741,
     "pat": 39
+  },
+  {
+    "name": "Evan Svoboda",
+    "pos": "TE",
+    "team": "NO",
+    "depth": "TE1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 60,
+    "recYds": 650,
+    "recTd": 5,
+    "fum": 1
   },
   {
     "name": "Darren Waller",
@@ -9451,6 +9511,21 @@
     "fum": 0
   },
   {
+    "name": "Tyrone Broden",
+    "pos": "WR",
+    "team": "SEA",
+    "depth": "WR1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 20,
+    "rushTd": 0,
+    "rec": 80,
+    "recYds": 1000,
+    "recTd": 6,
+    "fum": 1
+  },
+  {
     "name": "Tyson Bagent",
     "pos": "QB",
     "team": "CHI",
@@ -9522,7 +9597,7 @@
     "name": "Ted Hurst III",
     "pos": "WR",
     "team": "TB",
-    "depth": "WR3",
+    "depth": "WR2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9609,18 +9684,18 @@
     "fum": 1
   },
   {
-    "name": "Matt Lauter",
-    "pos": "TE",
-    "team": "NO",
-    "depth": "TE1",
+    "name": "Kaden Wetjen",
+    "pos": "WR",
+    "team": "PIT",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 0,
+    "rushYds": 20,
     "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
+    "rec": 2,
+    "recYds": 22,
+    "recTd": 6,
     "fum": 1
   },
   {
@@ -9651,6 +9726,21 @@
     "rec": 92,
     "recYds": 969,
     "recTd": 6,
+    "fum": 1
+  },
+  {
+    "name": "Ulysses Bentley IV",
+    "pos": "RB",
+    "team": "CLE",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
     "fum": 1
   },
   {
@@ -9767,6 +9857,21 @@
     "fum": 1
   },
   {
+    "name": "Jack Strand",
+    "pos": "QB",
+    "team": "ATL",
+    "depth": "QB3",
+    "passYds": 3400,
+    "passTd": 20,
+    "int": 11,
+    "rushYds": 200,
+    "rushTd": 2,
+    "rec": 0,
+    "recYds": 0,
+    "recTd": 0,
+    "fum": 2
+  },
+  {
     "name": "Will Sheppard",
     "pos": "WR",
     "team": "MIA",
@@ -9875,7 +9980,7 @@
     "name": "KC Concepcion Jr.",
     "pos": "WR",
     "team": "CLE",
-    "depth": "WR2",
+    "depth": "WR1",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -10127,6 +10232,21 @@
     "fum": 2
   },
   {
+    "name": "Jameson Geers",
+    "pos": "TE",
+    "team": "MIA",
+    "depth": "TE1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 60,
+    "recYds": 650,
+    "recTd": 5,
+    "fum": 1
+  },
+  {
     "name": "Kansas City Chiefs DEF",
     "pos": "DEF",
     "team": "KC",
@@ -10242,7 +10362,7 @@
     "name": "Drake Maye",
     "pos": "QB",
     "team": "NE",
-    "depth": "QB2",
+    "depth": "QB3",
     "passYds": 3854,
     "passTd": 29,
     "int": 11,
