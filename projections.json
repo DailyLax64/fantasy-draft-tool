@@ -116,7 +116,7 @@
     "name": "Kayshon Boutte",
     "pos": "WR",
     "team": "HOU",
-    "depth": "WR5",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -577,6 +577,14 @@
     "fum": 1
   },
   {
+    "name": "Tanner Brown",
+    "pos": "K",
+    "team": "NO",
+    "depth": "K1",
+    "fgYds": 1150,
+    "pat": 36
+  },
+  {
     "name": "Robert Henry Jr.",
     "pos": "RB",
     "team": "WAS",
@@ -595,7 +603,7 @@
     "name": "Efton Chism III",
     "pos": "WR",
     "team": "NE",
-    "depth": "WR5",
+    "depth": "WR4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -603,8 +611,8 @@
     "rushTd": 0,
     "rec": 2,
     "recYds": 25,
-    "recTd": 6,
-    "fum": 1
+    "recTd": 2,
+    "fum": 0
   },
   {
     "name": "Rachaad White",
@@ -2761,21 +2769,6 @@
     "fum": 0
   },
   {
-    "name": "Luke McCaffrey",
-    "pos": "WR",
-    "team": "WAS",
-    "depth": "WR5",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 4,
-    "recYds": 53,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Jake Elliott",
     "pos": "K",
     "team": "PHI",
@@ -2811,6 +2804,21 @@
     "rec": 38,
     "recYds": 273,
     "recTd": 1,
+    "fum": 1
+  },
+  {
+    "name": "Mason Tipton",
+    "pos": "WR",
+    "team": "NO",
+    "depth": "WR6",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 20,
+    "rushTd": 0,
+    "rec": 80,
+    "recYds": 1000,
+    "recTd": 6,
     "fum": 1
   },
   {
@@ -3132,21 +3140,6 @@
     "rushTd": 0,
     "rec": 17,
     "recYds": 171,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
-    "name": "Lil'Jordan Humphrey",
-    "pos": "WR",
-    "team": "DEN",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 8,
-    "recYds": 100,
     "recTd": 1,
     "fum": 1
   },
@@ -4493,21 +4486,6 @@
     "fum": 1
   },
   {
-    "name": "CJ Donaldson",
-    "pos": "RB",
-    "team": "NO",
-    "depth": "RB4",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 36,
-    "rushTd": 8,
-    "rec": 1,
-    "recYds": 6,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Mecole Hardman Jr.",
     "pos": "WR",
     "team": "IND",
@@ -5537,7 +5515,7 @@
     "name": "Cedric Tillman",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -5959,21 +5937,6 @@
     "rushTd": 0,
     "rec": 12,
     "recYds": 114,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
-    "name": "Quinshon Judkins",
-    "pos": "RB",
-    "team": "CLE",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 1012,
-    "rushTd": 6,
-    "rec": 32,
-    "recYds": 228,
     "recTd": 1,
     "fum": 1
   },
@@ -6800,7 +6763,7 @@
     "name": "Dylan Sampson",
     "pos": "RB",
     "team": "CLE",
-    "depth": "RB2",
+    "depth": "RB1",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7002,16 +6965,16 @@
     "name": "Raheim Sanders",
     "pos": "RB",
     "team": "CLE",
-    "depth": "RB3",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
     "rushYds": 20,
-    "rushTd": 2,
+    "rushTd": 4,
     "rec": 2,
     "recYds": 7,
-    "recTd": 0,
-    "fum": 0
+    "recTd": 1,
+    "fum": 1
   },
   {
     "name": "AJ Henning",
@@ -7251,21 +7214,6 @@
     "recYds": 214,
     "recTd": 1,
     "fum": 1
-  },
-  {
-    "name": "Kyle Williams",
-    "pos": "WR",
-    "team": "NE",
-    "depth": "WR4",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 4,
-    "rushTd": 0,
-    "rec": 10,
-    "recYds": 148,
-    "recTd": 1,
-    "fum": 0
   },
   {
     "name": "Temarrick Hemingway",
@@ -9063,7 +9011,7 @@
     "name": "Nikko Remigio",
     "pos": "WR",
     "team": "HOU",
-    "depth": "WR6",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -10056,21 +10004,6 @@
     "pos": "WR",
     "team": "SF",
     "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
-    "name": "Beaux Collins",
-    "pos": "WR",
-    "team": "ATL",
-    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
