@@ -263,21 +263,6 @@
     "fum": 2
   },
   {
-    "name": "Josh Kelly",
-    "pos": "WR",
-    "team": "HOU",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Ke'Shawn Williams",
     "pos": "WR",
     "team": "ARI",
@@ -502,21 +487,6 @@
     "fum": 1
   },
   {
-    "name": "Colston Loveland",
-    "pos": "TE",
-    "team": "CHI",
-    "depth": "TE3",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 4,
-    "rushTd": 0,
-    "rec": 84,
-    "recYds": 950,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "James Cook III",
     "pos": "RB",
     "team": "BUF",
@@ -643,21 +613,6 @@
     "recYds": 0,
     "recTd": 0,
     "fum": 3
-  },
-  {
-    "name": "Charlie Jones",
-    "pos": "WR",
-    "team": "NYG",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
   },
   {
     "name": "Andy Dalton",
@@ -1587,7 +1542,7 @@
     "name": "K.J. Osborn",
     "pos": "WR",
     "team": "TEN",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -1635,21 +1590,6 @@
     "depth": "K1",
     "fgYds": 741,
     "pat": 35
-  },
-  {
-    "name": "Will Mallory",
-    "pos": "TE",
-    "team": "IND",
-    "depth": "TE3",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
-    "fum": 1
   },
   {
     "name": "Thomas Gordon",
@@ -1730,7 +1670,7 @@
     "name": "Zach Ertz",
     "pos": "TE",
     "team": "PHI",
-    "depth": "TE2",
+    "depth": "TE1",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -1873,6 +1813,21 @@
     "rec": 80,
     "recYds": 1000,
     "recTd": 6,
+    "fum": 1
+  },
+  {
+    "name": "Grant Calcaterra",
+    "pos": "TE",
+    "team": "PHI",
+    "depth": "TE3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 10,
+    "recYds": 96,
+    "recTd": 1,
     "fum": 1
   },
   {
@@ -2056,6 +2011,21 @@
     "fum": 1
   },
   {
+    "name": "Pharaoh Brown",
+    "pos": "TE",
+    "team": "IND",
+    "depth": "TE3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 60,
+    "recYds": 650,
+    "recTd": 5,
+    "fum": 1
+  },
+  {
     "name": "Jacob Saylors",
     "pos": "RB",
     "team": "DET",
@@ -2179,7 +2149,7 @@
     "name": "Eli Stowers",
     "pos": "TE",
     "team": "PHI",
-    "depth": "TE3",
+    "depth": "TE2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -2804,21 +2774,6 @@
     "rec": 38,
     "recYds": 273,
     "recTd": 1,
-    "fum": 1
-  },
-  {
-    "name": "Mason Tipton",
-    "pos": "WR",
-    "team": "NO",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
     "fum": 1
   },
   {
@@ -3469,7 +3424,7 @@
     "name": "Seth McGowan",
     "pos": "RB",
     "team": "IND",
-    "depth": "RB2",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3477,7 +3432,7 @@
     "rushTd": 1,
     "rec": 7,
     "recYds": 49,
-    "recTd": 1,
+    "recTd": 2,
     "fum": 1
   },
   {
@@ -4096,21 +4051,6 @@
     "fum": 1
   },
   {
-    "name": "Davon Booth",
-    "pos": "RB",
-    "team": "IND",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Sean McKeon",
     "pos": "TE",
     "team": "IND",
@@ -4528,21 +4468,6 @@
     "rec": 80,
     "recYds": 1000,
     "recTd": 6,
-    "fum": 1
-  },
-  {
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "team": "PHI",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 53,
-    "recYds": 590,
-    "recTd": 4,
     "fum": 1
   },
   {
@@ -5515,7 +5440,7 @@
     "name": "Cedric Tillman",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR5",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7271,7 +7196,7 @@
     "name": "Hassan Haskins",
     "pos": "RB",
     "team": "CLE",
-    "depth": "RB1",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -8005,7 +7930,7 @@
     "name": "DJ Giddens",
     "pos": "RB",
     "team": "IND",
-    "depth": "RB3",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -8013,8 +7938,8 @@
     "rushTd": 1,
     "rec": 6,
     "recYds": 43,
-    "recTd": 0,
-    "fum": 0
+    "recTd": 1,
+    "fum": 1
   },
   {
     "name": "Jordan James",
@@ -8587,21 +8512,6 @@
     "fum": 1
   },
   {
-    "name": "Harrison Bryant",
-    "pos": "TE",
-    "team": "IND",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 2,
-    "recYds": 20,
-    "recTd": 5,
-    "fum": 1
-  },
-  {
     "name": "Skyler Bell",
     "pos": "WR",
     "team": "BUF",
@@ -8966,7 +8876,7 @@
     "name": "Jalen Reagor",
     "pos": "WR",
     "team": "MIA",
-    "depth": "WR6",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9376,21 +9286,6 @@
     "fum": 1
   },
   {
-    "name": "Jawhar Jordan",
-    "pos": "RB",
-    "team": "HOU",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 127,
-    "rushTd": 1,
-    "rec": 5,
-    "recYds": 33,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Daniel Carlson",
     "pos": "K",
     "team": "MIA",
@@ -9650,7 +9545,7 @@
     "name": "Qadir Ismail",
     "pos": "WR",
     "team": "CHI",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9868,7 +9763,7 @@
     "name": "Jalen Cropper",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
