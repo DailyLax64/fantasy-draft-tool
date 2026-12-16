@@ -158,21 +158,6 @@
     "fum": 1
   },
   {
-    "name": "Behren Morton",
-    "pos": "QB",
-    "team": "NE",
-    "depth": "QB3",
-    "passYds": 3400,
-    "passTd": 20,
-    "int": 11,
-    "rushYds": 200,
-    "rushTd": 2,
-    "rec": 0,
-    "recYds": 0,
-    "recTd": 0,
-    "fum": 2
-  },
-  {
     "name": "Oronde Gadsden",
     "pos": "TE",
     "team": "LAC",
@@ -2447,21 +2432,6 @@
     "fum": 2
   },
   {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "team": "LAC",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 6,
-    "rushTd": 0,
-    "rec": 39,
-    "recYds": 493,
-    "recTd": 4,
-    "fum": 1
-  },
-  {
     "name": "Jakobi Meyers",
     "pos": "WR",
     "team": "JAX",
@@ -3469,7 +3439,7 @@
     "name": "Tim Patrick",
     "pos": "WR",
     "team": "NYJ",
-    "depth": "WR5",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -4867,6 +4837,21 @@
     "fum": 1
   },
   {
+    "name": "Joshua Pitsenberger",
+    "pos": "RB",
+    "team": "HOU",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
+  },
+  {
     "name": "Bijan Robinson",
     "pos": "RB",
     "team": "ATL",
@@ -4978,6 +4963,21 @@
     "depth": "K1",
     "fgYds": 792,
     "pat": 36
+  },
+  {
+    "name": "Jaydon Blue",
+    "pos": "RB",
+    "team": "NO",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 289,
+    "rushTd": 2,
+    "rec": 9,
+    "recYds": 67,
+    "recTd": 2,
+    "fum": 1
   },
   {
     "name": "Cody White",
@@ -5776,21 +5776,6 @@
     "fum": 1
   },
   {
-    "name": "Dont'e Thornton Jr.",
-    "pos": "WR",
-    "team": "LV",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 2,
-    "recYds": 27,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Dominic Lovett",
     "pos": "WR",
     "team": "DET",
@@ -6124,12 +6109,12 @@
     "name": "Cade Klubnik",
     "pos": "QB",
     "team": "NYJ",
-    "depth": "QB2",
+    "depth": "QB3",
     "passYds": 400,
     "passTd": 2,
     "int": 2,
     "rushYds": 20,
-    "rushTd": 1,
+    "rushTd": 2,
     "rec": 0,
     "recYds": 0,
     "recTd": 0,
@@ -6827,6 +6812,21 @@
     "fum": 1
   },
   {
+    "name": "Lance Mason",
+    "pos": "TE",
+    "team": "NE",
+    "depth": "TE1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 13,
+    "recYds": 126,
+    "recTd": 1,
+    "fum": 1
+  },
+  {
     "name": "Thomas Odukoya",
     "pos": "TE",
     "team": "KC",
@@ -7025,7 +7025,7 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "team": "PHI",
-    "depth": "RB3",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7033,7 +7033,7 @@
     "rushTd": 3,
     "rec": 8,
     "recYds": 59,
-    "recTd": 0,
+    "recTd": 2,
     "fum": 1
   },
   {
@@ -7137,21 +7137,6 @@
     "rushTd": 6,
     "rec": 29,
     "recYds": 214,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
-    "name": "Kyle Williams",
-    "pos": "WR",
-    "team": "NE",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 4,
-    "rushTd": 0,
-    "rec": 10,
-    "recYds": 148,
     "recTd": 1,
     "fum": 1
   },
@@ -9174,21 +9159,6 @@
     "fum": 1
   },
   {
-    "name": "Myles Price",
-    "pos": "WR",
-    "team": "MIN",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Denver Broncos DEF",
     "pos": "DEF",
     "team": "DEN",
@@ -9562,21 +9532,6 @@
     "rec": 11,
     "recYds": 78,
     "recTd": 1,
-    "fum": 1
-  },
-  {
-    "name": "Qadir Ismail",
-    "pos": "WR",
-    "team": "CHI",
-    "depth": "WR5",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
     "fum": 1
   },
   {
@@ -10243,7 +10198,7 @@
     "name": "Drake Maye",
     "pos": "QB",
     "team": "NE",
-    "depth": "QB2",
+    "depth": "QB3",
     "passYds": 3854,
     "passTd": 29,
     "int": 11,
