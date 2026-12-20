@@ -26,16 +26,16 @@
     "name": "Salvon Ahmed",
     "pos": "RB",
     "team": "CHI",
-    "depth": "RB3",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 300,
-    "rushTd": 2,
-    "rec": 15,
-    "recYds": 100,
-    "recTd": 0,
-    "fum": 0
+    "rushYds": 950,
+    "rushTd": 8,
+    "rec": 40,
+    "recYds": 300,
+    "recTd": 2,
+    "fum": 1
   },
   {
     "name": "CeeDee Lamb",
@@ -126,6 +126,21 @@
     "recYds": 364,
     "recTd": 2,
     "fum": 2
+  },
+  {
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "team": "LAC",
+    "depth": "RB1",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 40,
+    "rushTd": 8,
+    "rec": 2,
+    "recYds": 15,
+    "recTd": 2,
+    "fum": 1
   },
   {
     "name": "Adam Randall",
@@ -520,15 +535,15 @@
     "name": "Jashaun Corbin",
     "pos": "RB",
     "team": "DAL",
-    "depth": "RB1",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
+    "rushYds": 550,
+    "rushTd": 4,
+    "rec": 25,
+    "recYds": 180,
+    "recTd": 1,
     "fum": 1
   },
   {
@@ -813,16 +828,16 @@
     "name": "Khalil Herbert",
     "pos": "RB",
     "team": "ATL",
-    "depth": "RB2",
+    "depth": "RB3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 550,
-    "rushTd": 4,
-    "rec": 25,
-    "recYds": 180,
-    "recTd": 1,
-    "fum": 1
+    "rushYds": 300,
+    "rushTd": 2,
+    "rec": 15,
+    "recYds": 100,
+    "recTd": 0,
+    "fum": 0
   },
   {
     "name": "Jaxon Smith-Njigba",
@@ -985,7 +1000,7 @@
     "name": "Daniel Jones",
     "pos": "QB",
     "team": "ATL",
-    "depth": "QB1",
+    "depth": "QB2",
     "passYds": 3286,
     "passTd": 19,
     "int": 11,
@@ -1171,21 +1186,6 @@
     "fum": 1
   },
   {
-    "name": "Jabari Small",
-    "pos": "RB",
-    "team": "DET",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Omari Evans",
     "pos": "WR",
     "team": "KC",
@@ -1243,6 +1243,21 @@
     "rec": 2,
     "recYds": 22,
     "recTd": 6,
+    "fum": 1
+  },
+  {
+    "name": "Brian Robinson Jr.",
+    "pos": "RB",
+    "team": "ATL",
+    "depth": "RB2",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 358,
+    "rushTd": 2,
+    "rec": 13,
+    "recYds": 91,
+    "recTd": 1,
     "fum": 1
   },
   {
@@ -1433,14 +1448,6 @@
     "fum": 1
   },
   {
-    "name": "Dominic Zvada",
-    "pos": "K",
-    "team": "NYG",
-    "depth": "K1",
-    "fgYds": 393,
-    "pat": 36
-  },
-  {
     "name": "Hendon Hooker",
     "pos": "QB",
     "team": "TEN",
@@ -1534,7 +1541,7 @@
     "name": "K.J. Osborn",
     "pos": "WR",
     "team": "TEN",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -2589,21 +2596,6 @@
     "fum": 1
   },
   {
-    "name": "Anthony Smith",
-    "pos": "WR",
-    "team": "DAL",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Craig Reynolds",
     "pos": "RB",
     "team": "TB",
@@ -3049,7 +3041,7 @@
     "name": "Lil'Jordan Humphrey",
     "pos": "WR",
     "team": "DEN",
-    "depth": "WR1",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3398,21 +3390,6 @@
     "fum": 1
   },
   {
-    "name": "Deven Thompkins",
-    "pos": "WR",
-    "team": "LV",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
     "name": "Dayton Wade",
     "pos": "WR",
     "team": "MIN",
@@ -3581,7 +3558,7 @@
     "name": "Devin Duvernay",
     "pos": "WR",
     "team": "BAL",
-    "depth": "WR1",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -3980,21 +3957,6 @@
     "rec": 40,
     "recYds": 300,
     "recTd": 2,
-    "fum": 1
-  },
-  {
-    "name": "Sean McKeon",
-    "pos": "TE",
-    "team": "IND",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
     "fum": 1
   },
   {
@@ -4742,7 +4704,7 @@
     "name": "Jam Miller",
     "pos": "RB",
     "team": "ATL",
-    "depth": "RB3",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -4750,8 +4712,8 @@
     "rushTd": 1,
     "rec": 3,
     "recYds": 22,
-    "recTd": 0,
-    "fum": 0
+    "recTd": 2,
+    "fum": 1
   },
   {
     "name": "Darren Fells",
@@ -4947,14 +4909,6 @@
     "recYds": 234,
     "recTd": 1,
     "fum": 1
-  },
-  {
-    "name": "Chris Boswell",
-    "pos": "K",
-    "team": "PIT",
-    "depth": "K1",
-    "fgYds": 792,
-    "pat": 36
   },
   {
     "name": "Jaydon Blue",
@@ -5351,6 +5305,21 @@
     "rec": 80,
     "recYds": 1000,
     "recTd": 6,
+    "fum": 1
+  },
+  {
+    "name": "Brevin Jordan",
+    "pos": "TE",
+    "team": "HOU",
+    "depth": "TE3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 4,
+    "recYds": 21,
+    "recTd": 5,
     "fum": 1
   },
   {
@@ -6161,12 +6130,12 @@
     "name": "Brady Cook",
     "pos": "QB",
     "team": "MIA",
-    "depth": "QB3",
-    "passYds": 3400,
-    "passTd": 20,
-    "int": 11,
-    "rushYds": 200,
-    "rushTd": 2,
+    "depth": "QB2",
+    "passYds": 2800,
+    "passTd": 15,
+    "int": 9,
+    "rushYds": 100,
+    "rushTd": 1,
     "rec": 0,
     "recYds": 0,
     "recTd": 0,
@@ -6334,7 +6303,7 @@
     "name": "Jaden Bradley",
     "pos": "WR",
     "team": "WAS",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -6403,21 +6372,6 @@
     "rec": 36,
     "recYds": 287,
     "recTd": 2,
-    "fum": 1
-  },
-  {
-    "name": "Shawn Bowman",
-    "pos": "TE",
-    "team": "ARI",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
     "fum": 1
   },
   {
@@ -6560,7 +6514,7 @@
     "name": "Gage Larvadain",
     "pos": "WR",
     "team": "BAL",
-    "depth": "WR5",
+    "depth": "WR1",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -6599,21 +6553,6 @@
     "rec": 80,
     "recYds": 1000,
     "recTd": 6,
-    "fum": 1
-  },
-  {
-    "name": "Carlos Washington Jr.",
-    "pos": "RB",
-    "team": "MIA",
-    "depth": "RB1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
     "fum": 1
   },
   {
@@ -6710,7 +6649,7 @@
     "name": "David Moore",
     "pos": "WR",
     "team": "CAR",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7218,16 +7157,16 @@
     "name": "Hassan Haskins",
     "pos": "RB",
     "team": "CLE",
-    "depth": "RB1",
+    "depth": "RB3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 950,
-    "rushTd": 8,
-    "rec": 40,
-    "recYds": 300,
-    "recTd": 2,
-    "fum": 1
+    "rushYds": 300,
+    "rushTd": 2,
+    "rec": 15,
+    "recYds": 100,
+    "recTd": 0,
+    "fum": 0
   },
   {
     "name": "Carson Wentz",
@@ -7278,7 +7217,7 @@
     "name": "Emari Demercado",
     "pos": "RB",
     "team": "HOU",
-    "depth": "RB2",
+    "depth": "RB3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7287,7 +7226,7 @@
     "rec": 17,
     "recYds": 119,
     "recTd": 1,
-    "fum": 1
+    "fum": 0
   },
   {
     "name": "Theo Wease Jr.",
@@ -7365,6 +7304,21 @@
     "fum": 1
   },
   {
+    "name": "Malik Willis",
+    "pos": "QB",
+    "team": "MIA",
+    "depth": "QB1",
+    "passYds": 2848,
+    "passTd": 17,
+    "int": 9,
+    "rushYds": 712,
+    "rushTd": 5,
+    "rec": 0,
+    "recYds": 0,
+    "recTd": 0,
+    "fum": 2
+  },
+  {
     "name": "Sione Vaki",
     "pos": "RB",
     "team": "DET",
@@ -7435,12 +7389,12 @@
     "name": "Kyle McCord",
     "pos": "QB",
     "team": "MIA",
-    "depth": "QB2",
-    "passYds": 2800,
-    "passTd": 15,
-    "int": 9,
-    "rushYds": 100,
-    "rushTd": 1,
+    "depth": "QB3",
+    "passYds": 3400,
+    "passTd": 20,
+    "int": 11,
+    "rushYds": 200,
+    "rushTd": 2,
     "rec": 0,
     "recYds": 0,
     "recTd": 0,
@@ -7668,16 +7622,16 @@
     "name": "Tylan Wallace",
     "pos": "WR",
     "team": "CLE",
-    "depth": "WR4",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
-    "rushYds": 0,
+    "rushYds": 20,
     "rushTd": 0,
     "rec": 2,
     "recYds": 22,
-    "recTd": 2,
-    "fum": 0
+    "recTd": 6,
+    "fum": 1
   },
   {
     "name": "Michael Wortham",
@@ -7833,7 +7787,7 @@
     "name": "Isaiah Bond",
     "pos": "WR",
     "team": "CLE",
-    "depth": "WR5",
+    "depth": "WR4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -7842,7 +7796,7 @@
     "rec": 22,
     "recYds": 269,
     "recTd": 2,
-    "fum": 1
+    "fum": 0
   },
   {
     "name": "Tennessee Titans DEF",
@@ -7865,21 +7819,6 @@
     "recYds": 46,
     "recTd": 0,
     "fum": 0
-  },
-  {
-    "name": "Drake Dabney",
-    "pos": "TE",
-    "team": "GB",
-    "depth": "TE1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 0,
-    "rushTd": 0,
-    "rec": 60,
-    "recYds": 650,
-    "recTd": 5,
-    "fum": 1
   },
   {
     "name": "Micah Simon",
@@ -8317,6 +8256,21 @@
     "fum": 1
   },
   {
+    "name": "Hayden Large",
+    "pos": "TE",
+    "team": "CHI",
+    "depth": "TE3",
+    "passYds": 0,
+    "passTd": 0,
+    "int": 0,
+    "rushYds": 0,
+    "rushTd": 0,
+    "rec": 60,
+    "recYds": 650,
+    "recTd": 5,
+    "fum": 1
+  },
+  {
     "name": "Jonah Coleman",
     "pos": "RB",
     "team": "DEN",
@@ -8380,7 +8334,7 @@
     "name": "Carter Bradley",
     "pos": "QB",
     "team": "JAX",
-    "depth": "QB1",
+    "depth": "QB3",
     "passYds": 3400,
     "passTd": 20,
     "int": 11,
@@ -8542,21 +8496,6 @@
     "fum": 1
   },
   {
-    "name": "Skyler Bell",
-    "pos": "WR",
-    "team": "BUF",
-    "depth": "WR6",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 5,
-    "rushTd": 0,
-    "rec": 22,
-    "recYds": 291,
-    "recTd": 2,
-    "fum": 1
-  },
-  {
     "name": "Charlie Kolar",
     "pos": "TE",
     "team": "LAC",
@@ -8684,6 +8623,14 @@
     "pts": 79.0
   },
   {
+    "name": "Tyler Loop",
+    "pos": "K",
+    "team": "BAL",
+    "depth": "K1",
+    "fgYds": 741,
+    "pat": 42
+  },
+  {
     "name": "Michael Mayer",
     "pos": "TE",
     "team": "LV",
@@ -8778,16 +8725,16 @@
     "name": "Roschon Johnson",
     "pos": "RB",
     "team": "CHI",
-    "depth": "RB4",
+    "depth": "RB3",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
     "rushYds": 42,
-    "rushTd": 8,
+    "rushTd": 2,
     "rec": 2,
     "recYds": 14,
-    "recTd": 2,
-    "fum": 1
+    "recTd": 0,
+    "fum": 0
   },
   {
     "name": "Ka'imi Fairbairn",
@@ -8966,7 +8913,7 @@
     "name": "Cedrick Wilson Jr.",
     "pos": "WR",
     "team": "DET",
-    "depth": "WR1",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9297,7 +9244,7 @@
     "name": "Zamir White",
     "pos": "RB",
     "team": "NO",
-    "depth": "RB1",
+    "depth": "RB4",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9312,7 +9259,7 @@
     "name": "Jawhar Jordan",
     "pos": "RB",
     "team": "HOU",
-    "depth": "RB1",
+    "depth": "RB2",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9320,7 +9267,7 @@
     "rushTd": 1,
     "rec": 5,
     "recYds": 33,
-    "recTd": 2,
+    "recTd": 1,
     "fum": 1
   },
   {
@@ -9831,7 +9778,7 @@
     "name": "Jalen Cropper",
     "pos": "WR",
     "team": "NO",
-    "depth": "WR1",
+    "depth": "WR6",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -9966,21 +9913,6 @@
     "name": "Wesley Grimes",
     "pos": "WR",
     "team": "SF",
-    "depth": "WR1",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 20,
-    "rushTd": 0,
-    "rec": 80,
-    "recYds": 1000,
-    "recTd": 6,
-    "fum": 1
-  },
-  {
-    "name": "Beaux Collins",
-    "pos": "WR",
-    "team": "ATL",
     "depth": "WR1",
     "passYds": 0,
     "passTd": 0,
@@ -10412,21 +10344,6 @@
     "pts": 92.0
   },
   {
-    "name": "Cade Stover",
-    "pos": "TE",
-    "team": "HOU",
-    "depth": "TE3",
-    "passYds": 0,
-    "passTd": 0,
-    "int": 0,
-    "rushYds": 2,
-    "rushTd": 0,
-    "rec": 14,
-    "recYds": 130,
-    "recTd": 1,
-    "fum": 1
-  },
-  {
     "name": "Skyler Howard",
     "pos": "QB",
     "team": "SEA",
@@ -10445,7 +10362,7 @@
     "name": "Phillip Dorsett",
     "pos": "WR",
     "team": "ARI",
-    "depth": "WR1",
+    "depth": "WR5",
     "passYds": 0,
     "passTd": 0,
     "int": 0,
@@ -10485,14 +10402,6 @@
     "recYds": 775,
     "recTd": 5,
     "fum": 1
-  },
-  {
-    "name": "Riley Patterson",
-    "pos": "K",
-    "team": "BAL",
-    "depth": "K1",
-    "fgYds": 442,
-    "pat": 29
   },
   {
     "name": "Matthew Golden",
